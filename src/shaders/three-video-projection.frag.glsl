@@ -43,7 +43,7 @@ void main() {
     float edgeFactor = edgeFeather > 0.0 ? smoothstep(0.0, edgeFeather, minDist) : 1.0;
 
     vec4 color = texture(projectorMap, warpedUV);
-    vec3 outRGB = color.rgb * intensity * edgeFactor * opacity;
+    vec3 outRGB = color.rgb * intensity;
     float outA = color.a * edgeFactor * opacity;
     gl_FragColor = vec4(outRGB, outA);
 }
