@@ -1,6 +1,6 @@
 {
   "name": "vid3d-projection",
-  "version": "0.2.9",
+  "version": "0.3.0",
   "description": "A 3D video projection library for Three.js and CesiumJS",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
